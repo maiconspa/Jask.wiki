@@ -1,7 +1,8 @@
-`create database Jask;`
+<code>
+create database Jask;
 
-`use Jask;`
-
+use Jask;
+</code>
 `create table Usuario(`
 `nome varchar(60) not null,`
 `email varchar(200) not null unique,`
