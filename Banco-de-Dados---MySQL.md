@@ -1,5 +1,7 @@
     create database Jask;
 
+    use Jask;
+
     create table Usuario(
     nome varchar(60) not null,
     email varchar(200) not null unique,
