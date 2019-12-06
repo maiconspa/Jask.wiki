@@ -49,6 +49,9 @@
     foreign key (fk_apelido_proprietario) references Usuario(apelido)
     );
 
+    SET @@global.time_zone = '+3:00';
+
     insert into Usuario values ("Davi","davi.maicon@henrique.com","99999-9999","Bike","cemsenha","");
 
     SELECT * FROM Usuario WHERE apelido = 'Bike';
+
