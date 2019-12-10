@@ -42,7 +42,7 @@
     id_tarefa serial,
     fk_id_projeto bigint unsigned,
     fk_apelido_proprietario varchar(20),
-    estado varchar(30),
+    estado enum('1','2','3'),
     titulo varchar(20),
     descricao varchar(250),
     prioridade enum('1','2','3'),
