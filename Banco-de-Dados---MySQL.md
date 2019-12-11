@@ -59,6 +59,5 @@
     
     ##formato de data: aaaa-dd-mm
     INSERT INTO Mensagem VALUES (null, "Bike", "Bike","Olá Mensagem do mundo","2019-03-03","2019-02-05","visualizado");
-    truncate table Mensagem;
 
     SET @@GLOBAL.time_zone = '+3:00';
