@@ -1,10 +1,10 @@
-/*Criação do banco de dados*/
+#/*Criação do banco de dados*/
 create database Jask;
 
-/*Seleciona o banco de dados para ser utilizável*/
+#Seleciona o banco de dados para ser utilizável
 use Jask;
 
-/*------------------------------------CRIAÇÃO DAS TABELAS-----------------------------------*/
+#------------------------------------CRIAÇÃO DAS TABELAS-----------------------------------#
 
 create table Usuario(
 nome varchar(60) not null,
@@ -54,29 +54,29 @@ foreign key (fk_id_projeto) references Projeto(id_projeto),
 foreign key (fk_apelido_proprietario) references Usuario(apelido)
 );
 
-/*---------------------ALTERA O FUSO HORÁRIO DO BANCO DE DADOS PARA O BRASILEIRO----------------------*/
-/*(Utilizado para retirar os efeitos do Horário de Verão)*/
+#---------------------ALTERA O FUSO HORÁRIO DO BANCO DE DADOS PARA O BRASILEIRO----------------------#
+#(Utilizado para retirar os efeitos do Horário de Verão)#
 
 SET @@GLOBAL.time_zone = '+3:00';
 
-/*---------------------------------------------------------------------------------------------------*/
+#---------------------------------------------------------------------------------------------------#
 
 ##formato de data: aaaa-dd-mm
 ##INSERT INTO Mensagem VALUES (null, "Bike", "Bike","Olá Mensagem do mundo","2019-03-03","2019-02-05","visualizado");
 
-/*------------------------------------INSERÇÃO DOS DADOS NAS TABELAS-----------------------------------*/
+#------------------------------------INSERÇÃO DOS DADOS NAS TABELAS-----------------------------------#
 
-/*Cadastro dos usuários*/
+#Cadastro dos usuários#
 insert into Usuario values ("Larissa", "larissa@gmail.com", "91234-5678", "Lari", "senha", "");
 insert into Usuario values ("Rafael","rafael@gmail.com", "98765-4321", "Rafa", "semsenha", "");
 
-/*Cadastro dos Projetos*/
+#Cadastro dos Projetos#
 insert into Projeto values (null, "Banco de Dados", "Lari");
 insert into Projeto values (null, "Java", "Lari");
 insert into Projeto values (null, "Git", "Rafa");
 insert into Projeto values (null, "LPI", "Rafa");
 
-/*Cadastro das tarefas*/
+#Cadastro das tarefas#
 insert into Tarefa values(null, 1, "Lari", 1, "Update", "Aprender como atualizar uma linha de dados do banco", 1);
 insert into Tarefa values(null, 1, "Lari", 2, "Drop Database", "Apaga toda a estrutura do banco de dados do sistema", 1);
 insert into Tarefa values(null, 1, "Lari", 3, "Select From", "Aprender como exibir dados do banco na tela", 1);
@@ -93,14 +93,13 @@ insert into Tarefa values(null, 4, "Rafa", 1, "DAO", "Fazer o acesso do Java aos
 insert into Tarefa values(null, 4, "Rafa", 2, "Banco de Dados", "Criar o BD e estruturar as classes", 1);
 insert into Tarefa values(null, 4, "Rafa", 3, "Interface", "Montar interfaces gráficas para a aplicação", 1);
 
-/*Cadastro dos Item_usuario_projeto*/
+#Cadastro dos Item_usuario_projeto#
 insert into Item_usuario_projeto values(null, "Lari", 1);
 insert into Item_usuario_projeto values(null, "Lari", 2);
-
 insert into Item_usuario_projeto values(null, "Rafa", 3);
 insert into Item_usuario_projeto values(null, "Rafa", 4);
 
-/*--------------------------------------ÁREA DE TESTES-------------------------------------*/
+#--------------------------------------ÁREA DE TESTES-------------------------------------#
 
 -- Select * from Usuario;
 -- Select * from Projeto;
