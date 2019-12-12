@@ -62,13 +62,16 @@
     #---------------------------------------------------------------------------------------------------#
     
     ##formato de data: aaaa-dd-mm
-    ##INSERT INTO Mensagem VALUES (null, "Bike", "Bike","Olá Mensagem do mundo","2019-03-03","2019-02-05","visualizado");
+    ##INSERT INTO Mensagem
+    VALUES (null, "Bike", "Bike","Olá Mensagem do mundo","2019-03-03","2019-02-05","visualizado");
     
     #------------------------------------INSERÇÃO DOS DADOS NAS TABELAS-----------------------------------#
     
     #Cadastro dos usuários#
-    #insert into Usuario values ("Larissa", "larissa@gmail.com", "91234-5678", "Lari", "senha", "");
-    #insert into Usuario values ("Rafael","rafael@gmail.com", "98765-4321", "Rafa", "semsenha", "");
+    #insert into Usuario
+    values ("Larissa", "larissa@gmail.com", "91234-5678", "Lari", "senha", "");
+    #insert into Usuario
+    values ("Rafael","rafael@gmail.com", "98765-4321", "Rafa", "semsenha", "");
 
     #Cadastro dos Projetos#
     insert into Projeto values (null, "Banco de Dados", "Lari");
